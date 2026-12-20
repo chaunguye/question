@@ -1,0 +1,24 @@
+*{box-sizing:border-box}
+body{margin:0;min-height:100svh;display:grid;place-items:center;padding:24px 14px;color:#562737;background-color:#ffdfde;background-image:linear-gradient(#fff5 50%,transparent 50%),linear-gradient(90deg,#fff5 50%,transparent 50%);background-size:44px 44px;font:16px/1.5 system-ui;text-align:center}
+main{width:min(100%,560px);padding:40px clamp(18px,5vw,54px) 28px;background:#fffaf0;border:2px solid #7e3845;border-radius:32px;box-shadow:0 8px #fcadad,0 10px #7e3845,0 20px 50px #9b394421;outline:1px dashed #edb4a7;outline-offset:-12px}
+header,small{font-weight:bold;font-size:12px;letter-spacing:2px;color:#b63652}
+img{display:block;width:min(84%,300px);margin:22px auto 12px}
+h1{font: bold clamp(30px,5vw,43px)/1.09 Georgia;letter-spacing:-1.4px;margin:12px auto 24px;text-wrap:balance}
+button,input{font:inherit;color:inherit;border:1.5px solid #96384a;padding:12px 20px;border-radius:24px;background:#fff3ec;max-width:100%}
+button{cursor:pointer;font-weight:650;box-shadow:0 3px #92374b}
+button:hover{background:#ffdede}
+.primary{background:#d52e51;color:white}
+.primary:hover{background:#bc2342}
+.big{width:260px;font-size:clamp(30px,8vw,38px);padding:22px 10px;white-space:nowrap;border-radius:60px}
+.actions{display:flex;align-items:center;justify-content:center;gap:22px;min-height:76px}
+form,.stack{display:grid;gap:13px}
+footer{font-size:12px;color:#83565b;margin:30px auto 0}
+article{text-align:left;border-top:1px solid #efbaba;padding:12px 0;overflow-wrap:anywhere;white-space:pre-wrap}
+.actions button:last-child{flex:none}
+main:has(.bike) > img{display:none}
+main:has(.bike) header{margin-bottom:18px}
+.note:has(+ .scrap){font-size:15px;font-weight:400;line-height:1.5;color:#764957;margin:-10px auto 0;max-width:38ch;text-wrap:pretty}
+.scrap{position:relative;width:min(67%,245px,29svh);aspect-ratio:890/820;margin:16px auto 22px;left:6%;background:center/contain no-repeat url(/paper.svg);filter:drop-shadow(1px 4px 3px #70304333)}
+.scrap .bike{position:absolute;margin:0;width:161.798%;max-width:none;left:-32.022%;top:5.854%;clip-path:polygon(22.9% 53%,23% 47%,25% 46%,24% 43%,26% 35%,26% 31%,28% 30%,26% 22%,28% 17%,39% 22%,49% 30%,52% 35%,53% 46%,57% 42%,54% 28%,50% 29%,47% 25%,47% 21%,53% 16%,53% 14%,47% 13%,46% 9%,47% 5%,51% 5%,55% 15%,59% 10%,62% 13%,63% 3%,66% 0,67% 5%,64% 12%,64% 16%,67% 18%,67% 21%,64% 23%,64% 24%,71% 35%,74% 42%,74% 51%,70% 55%,75% 61%,78% 71%,78% 85%,74% 93%,69% 95%,65% 92%,62% 86%,61% 77%,59% 80%,41% 71%,34% 74%,30% 70%,28% 61%)}
+.scrap figcaption{position:absolute;right:74%;top:-2%;white-space:nowrap;color:#ac3450;font: bold clamp(17px,4vw,22px)/1.2 "Bradley Hand","Segoe Print",cursive;transform:rotate(-10deg)}
+.scrap figcaption:after{content:'';position:absolute;right:28%;top:95%;width:55%;aspect-ratio:70/48;background:center/contain no-repeat url(/arrow.svg);transform:rotate(38deg)}

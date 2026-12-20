@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 184">
+<defs>
+<g id="cup" stroke="#592e32" stroke-width="4" stroke-linejoin="round">
+<path fill="none" stroke-width="16" d="M-44 7C-94-15-84 52-42 39"/>
+<path fill="none" stroke="#ffefd7" stroke-width="8" d="M-44 7C-94-15-84 52-42 39"/>
+<path fill="currentColor" d="M-56 0Q-54 76 0 73Q54 76 56 0Z"/>
+<ellipse rx="56" ry="15" fill="#fff8e7"/>
+<ellipse cy="3" rx="47" ry="10" fill="#b86b45" stroke-width="2"/>
+<path fill="#ffe7bd" stroke="none" d="M0 10Q-27 0-12-2Q-6-3 0 1Q8-5 15-1Q24 3 0 10"/>
+<path d="M-15 31v5m30-5v5m-21 2q6 9 12 0" stroke-linecap="round" fill="none"/>
+<path stroke="#f58986" stroke-width="8" stroke-linecap="round" d="M-29 40h6m46 0h6"/>
+</g></defs>
+<ellipse cx="181" cy="161" rx="141" ry="12" fill="#f2c8b5"/>
+<use href="#cup" transform="translate(124 87) rotate(10)" color="#fff0cd"/>
+<use href="#cup" transform="translate(236 87) scale(-1 1) rotate(10)" color="#ffacaa"/>
+<path fill="#ed4561" stroke="#792f41" stroke-width="3" d="M180 60C107 21 167-6 180 24C199-7 248 26 180 60Z"/>
+<path fill="#ffb12e" d="M67 35l5 14 12 4-12 4-5 14-4-14-13-4 13-4zm218 10 4 11 10 3-10 3-4 11-3-11-10-3 10-3z"/>
+</svg>

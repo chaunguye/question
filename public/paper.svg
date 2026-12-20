@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="285 -48 890 820">
+<defs>
+<filter id="tear" x="-10%" y="-10%" width="120%" height="120%">
+<feTurbulence type="fractalNoise" baseFrequency=".042" numOctaves="4" seed="7" result="grain"/>
+<feDisplacementMap in="SourceGraphic" in2="grain" scale="42" xChannelSelector="R" yChannelSelector="G"/>
+</filter>
+</defs>
+<path fill="white" stroke="white" stroke-width="49" stroke-linejoin="round" filter="url(#tear)" d="M330 402 L335 362 363 354 344 327 370 266 380 235 399 229 378 174 400 132 560 174 704 235 746 275 758 346 818 323 781 216 734 221 682 193 677 163 766 121 763 108 682 98 666 67 681 39 738 39 792 113 844 83 895 98 913 19 954 0 964 41 921 88 922 126 963 139 961 158 923 171 924 185 Q1090 316 1053 388 L1010 422 1073 465 Q1184 615 1060 710 Q929 762 872 596 L844 616 597 550 489 572 422 535 396 465Z"/>
+</svg>
